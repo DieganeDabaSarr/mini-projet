@@ -107,7 +107,7 @@ l'interface, jamais les classes concrètes.
 
 ## 6. Résultats obtenus
 
-Compilation et exécution testées avec succès (OpenJDK 21) :
+Voici les résultats des tests d'exécution (OpenJDK 21) :
 
 ```
 $ java passwordcracker.PasswordCracker -m DICO -h 86207cceebe2d60794083c05ed524423
@@ -129,7 +129,12 @@ Temps d'exécution  : 69 ms
 Password not found
 ```
 
-*Vidéo de démonstration : à ajouter ici (lien YouTube/Drive, max 10 minutes).*
+### Vidéo de démonstration
+
+[![Regarder la vidéo de démonstration](https://img.youtube.com/vi/9C86Rlmr0pY/0.jpg)](https://www.youtube.com/watch?v=9C86Rlmr0pY)
+
+Cliquez sur l'image ci-dessus pour visionner la vidéo de présentation de
+l'exécution de l'outil (durée : environ 9 minutes).
 
 ## 7. Difficultés rencontrées
 
